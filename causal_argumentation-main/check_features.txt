@@ -1,0 +1,55 @@
+--- Cell --- 
+import pandas as pd
+import numpy as np
+import scipy.stats as stats
+from sklearn.ensemble import RandomForestClassifier
+import matplotlib.pyplot as plt
+from ucimlrepo import fetch_ucirepo
+
+dataset = fetch_ucirepo(id=17)
+X = dataset.data.features
+y = dataset.data.targets
+
+df_bc = pd.concat([X, y], axis=1)
+df_bc['Diagnosis'] = (df_bc['Diagnosis'] == 'M').astype(int)
+
+features = ['perimeter3', 'concave_points3']
+# Drop missing values only for the selected features + target
+df_bc = df_bc[features + ['Diagnosis']].dropna().reset_index(drop=True)
+
+X_clean = df_bc[features].copy()
+y_clean = df_bc['Diagnosis']
+
+# Ensure numeric if needed
+cat_cols = X_clean.select_dtypes(exclude=[np.number]).columns.tolist()
+if cat_cols:
+    from sklearn.preprocessing import OrdinalEncoder
+    enc = OrdinalEncoder(handle_unknown='use_encoded_value', unknown_value=-1)
+    X_clean[cat_cols] = enc.fit_transform(X_clean[cat_cols].astype(str))
+
+# 1. P-value
+print("Evaluate Features using P-value:")
+p_values = {}
+for col in X_clean.columns:
+    try:
+        group0 = X_clean[y_clean == 0][col]
+        group1 = X_clean[y_clean == 1][col]
+        if len(group0) > 0 and len(group1) > 0:
+            t_stat, p = stats.ttest_ind(group0, group1)
+            p_values[col] = p
+    except:
+        pass
+
+p_df = pd.DataFrame(list(p_values.items()), columns=['Feature', 'P-Value']).sort_values('P-Value')
+print(p_df)
+
+# 2. Random Forest Feature Importances
+print("\nEvaluate Features using Random Forest:")
+rf = RandomForestClassifier(n_estimators=100, random_state=42)
+rf.fit(X_clean, y_clean)
+
+importances = pd.DataFrame({
+    'Feature': X_clean.columns,
+    'Importance': rf.feature_importances_
+}).sort_values('Importance', ascending=False)
+print(importances)

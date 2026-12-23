@@ -13,12 +13,12 @@ arg(HeartRate[79.000,inf)).
 arg(RiskLevel_0).
 arg(RiskLevel_1).
 
+att(Age[-inf,31.500),DiastolicBP[92.500,inf)).
 att(Age[-inf,31.500),BS[7.950,inf)).
 att(Age[-inf,31.500),BodyTemp[-inf,100.500)).
-att(Age[-inf,31.500),DiastolicBP[92.500,inf)).
-att(Age[31.500,inf),BodyTemp[100.500,inf)).
-att(Age[31.500,inf),BS[-inf,7.950)).
 att(Age[31.500,inf),DiastolicBP[-inf,92.500)).
+att(Age[31.500,inf),BS[-inf,7.950)).
+att(Age[31.500,inf),BodyTemp[100.500,inf)).
 att(DiastolicBP[-inf,92.500),SystolicBP[132.500,inf)).
 att(DiastolicBP[92.500,inf),SystolicBP[-inf,132.500)).
 att(BS[-inf,7.950),HeartRate[79.000,inf)).
@@ -27,12 +27,12 @@ att(SystolicBP[132.500,inf),RiskLevel_0).
 att(BS[7.950,inf),RiskLevel_0).
 att(SystolicBP[-inf,132.500),RiskLevel_1).
 att(BS[-inf,7.950),RiskLevel_1).
+att(Age[-inf,31.500),SystolicBP[132.500,inf)).
 att(Age[-inf,31.500),HeartRate[79.000,inf)).
 att(Age[-inf,31.500),RiskLevel_1).
-att(Age[-inf,31.500),SystolicBP[132.500,inf)).
+att(Age[31.500,inf),SystolicBP[-inf,132.500)).
 att(Age[31.500,inf),HeartRate[-inf,79.000)).
 att(Age[31.500,inf),RiskLevel_0).
-att(Age[31.500,inf),SystolicBP[-inf,132.500)).
 att(DiastolicBP[-inf,92.500),RiskLevel_1).
 att(DiastolicBP[92.500,inf),RiskLevel_0).
 att(Age[31.500,inf),Age[-inf,31.500)).
@@ -49,12 +49,12 @@ att(SystolicBP[132.500,inf),SystolicBP[-inf,132.500)).
 att(BS[7.950,inf),SystolicBP[-inf,132.500)).
 att(SystolicBP[132.500,inf),BS[-inf,7.950)).
 att(DiastolicBP[92.500,inf),BS[-inf,7.950)).
+att(DiastolicBP[92.500,inf),Age[-inf,31.500)).
 att(BS[7.950,inf),Age[-inf,31.500)).
 att(SystolicBP[132.500,inf),Age[-inf,31.500)).
-att(DiastolicBP[92.500,inf),Age[-inf,31.500)).
+att(DiastolicBP[-inf,92.500),Age[31.500,inf)).
 att(BS[-inf,7.950),Age[31.500,inf)).
 att(SystolicBP[-inf,132.500),Age[31.500,inf)).
-att(DiastolicBP[-inf,92.500),Age[31.500,inf)).
 att(SystolicBP[132.500,inf),DiastolicBP[-inf,92.500)).
 att(BS[7.950,inf),DiastolicBP[-inf,92.500)).
 att(SystolicBP[-inf,132.500),DiastolicBP[92.500,inf)).

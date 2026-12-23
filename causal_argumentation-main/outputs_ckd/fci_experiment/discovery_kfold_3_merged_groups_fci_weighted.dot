@@ -1,0 +1,23 @@
+digraph G {
+rankdir=LR;
+label="K-Fold 3 Merged Group Directions (corr = strongest pair)";
+labelloc=t;
+fontsize=20;
+al [shape=ellipse, fontsize=10];
+bu [shape=ellipse, fontsize=10];
+class [shape=ellipse, fontsize=10];
+dm [shape=ellipse, fontsize=10];
+htn [shape=ellipse, fontsize=10];
+rbcc [shape=ellipse, fontsize=10];
+sc [shape=ellipse, fontsize=10];
+sg [shape=ellipse, fontsize=10];
+al -> bu [arrowsize=0.9, label=" -0.703 ", fontsize=11, color="#c62828", penwidth=3.8125696465821846];
+al -> class [arrowsize=0.9, label=" -0.799 ", fontsize=11, color="#c62828", penwidth=4.194520659472592];
+dm -> bu [arrowsize=0.9, label=" +0.599 ", fontsize=11, color="#2e7d32", penwidth=3.3975240583131976];
+dm -> class [arrowsize=0.9, label=" +0.722 ", fontsize=11, color="#2e7d32", penwidth=3.8878008829200725];
+htn -> class [arrowsize=0.9, label=" -0.810 ", fontsize=11, color="#c62828", penwidth=4.2391935304437816];
+rbcc -> bu [arrowsize=0.9, label=" +0.688 ", fontsize=11, color="#2e7d32", penwidth=3.750857577604301];
+sc -> class [arrowsize=0.9, label=" +0.878 ", fontsize=11, color="#2e7d32", penwidth=4.513202611947195];
+sc -> rbcc [arrowsize=0.9, label=" -0.804 ", fontsize=11, color="#c62828", penwidth=4.214526654033898];
+sg -> class [arrowsize=0.9, label=" +0.867 ", fontsize=11, color="#2e7d32", penwidth=4.466745967900803];
+}

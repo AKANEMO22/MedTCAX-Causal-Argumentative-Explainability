@@ -1,0 +1,17 @@
+digraph G {
+rankdir=LR;
+label="Merged Group Directions (K-Fold=2, corr = strongest pair)";
+labelloc=t;
+fontsize=20;
+al [shape=ellipse, fontsize=10];
+class [shape=ellipse, fontsize=10];
+dm [shape=ellipse, fontsize=10];
+pcv [shape=ellipse, fontsize=10];
+sc [shape=ellipse, fontsize=10];
+sg [shape=ellipse, fontsize=10];
+al -> class [arrowsize=0.9, label=" -0.781 ", fontsize=11, color="#c62828", penwidth=4.12343115171311];
+dm -> class [arrowsize=0.9, label=" -0.716 ", fontsize=11, color="#c62828", penwidth=3.8633603266617107];
+pcv -> class [arrowsize=0.9, label=" +0.863 ", fontsize=11, color="#2e7d32", penwidth=4.452722220333023];
+sc -> class [arrowsize=0.9, label=" +0.879 ", fontsize=11, color="#2e7d32", penwidth=4.51437123226113];
+sg -> class [arrowsize=0.9, label=" +0.871 ", fontsize=11, color="#2e7d32", penwidth=4.483469043198682];
+}

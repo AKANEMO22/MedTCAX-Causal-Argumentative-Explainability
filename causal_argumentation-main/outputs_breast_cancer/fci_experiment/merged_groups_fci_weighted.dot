@@ -1,6 +1,6 @@
 digraph G {
 rankdir=LR;
-label="Merged Group Directions";
+label="Merged Group Directions (K-Fold=5, corr = strongest pair)";
 labelloc=t;
 fontsize=20;
 Diagnosis [shape=ellipse, fontsize=10];

@@ -1,0 +1,15 @@
+digraph G {
+rankdir=LR;
+label="K-Fold 4 Merged Group Directions (corr = strongest pair)";
+labelloc=t;
+fontsize=20;
+class [shape=ellipse, fontsize=10];
+dm [shape=ellipse, fontsize=10];
+hemo [shape=ellipse, fontsize=10];
+sc [shape=ellipse, fontsize=10];
+sg [shape=ellipse, fontsize=10];
+dm -> class [arrowsize=0.9, label=" -0.700 ", fontsize=11, color="#c62828", penwidth=3.8013837411272147];
+hemo -> class [arrowsize=0.9, label=" -0.888 ", fontsize=11, color="#c62828", penwidth=4.5508476832690095];
+sc -> class [arrowsize=0.9, label=" +0.878 ", fontsize=11, color="#2e7d32", penwidth=4.5116698360904355];
+sg -> class [arrowsize=0.9, label=" +0.849 ", fontsize=11, color="#2e7d32", penwidth=4.395498750508662];
+}
